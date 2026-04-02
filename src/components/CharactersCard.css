@@ -1,0 +1,27 @@
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 30px;
+  border: 2px solid #b89c3b;
+  border-radius: 12px;
+  background-color: #2a2a2a;
+  color: #eaeaea;
+  width: 300px;
+}
+
+.action-btn {
+  padding: 10px 20px;
+  background-color: #b89c3b;
+  color: #111;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.action-btn:hover {
+  background-color: #d4b545;
+}
